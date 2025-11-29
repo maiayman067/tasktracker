@@ -45,5 +45,11 @@ int main ()
         cout << "Invalid task number!\n";
     }
 
+     cout << "\nUpdated Task List:\n";
+    for (int i = 0; i < tasks.size(); i++)
+    {
+        cout << i + 1 << ". " << tasks[i] << endl;
+    }
+
     return 0;
 }
